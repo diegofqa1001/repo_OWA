@@ -3,13 +3,28 @@
   "upload_type": "software",
   "creators": [
     {
-      "name": "Quintero-Avellaneda, Diego",
-      "affiliation": "Faculty of Administration, Universidad Nacional de Colombia (National University of Colombia), Manizales Campus",
+      "name": "Quintero-Avellaneda, Diego Fernando",
+      "affiliation": "Universidad Nacional de Colombia, Sede Manizales",
       "orcid": "0009-0008-2422-5374"
+    },
+    {
+      "name": "Ramírez-Angulo, Pedro Julián",
+      "affiliation": "Universidad Nacional de Colombia, Sede Manizales"
+    },
+    {
+      "name": "León-Castro, Ernesto",
+      "affiliation": "Universidad Católica de la Santísima Concepción, Concepción, Chile"
     }
   ],
-  "description": "Profile-endogenous spectral OWA operator for portfolio recommendation: code, data snapshots, results and figure scripts of the doctoral research of Diego Quintero-Avellaneda (Universidad Nacional de Colombia, Manizales Campus). Version 1.3.1 adds the figure scripts and graphical abstract of the article on risk-order inversion in OWA-based portfolio recommendation.",
+  "description": "Profile-endogenous spectral OWA operator for portfolio recommendation: code, data snapshots, results and figure scripts of the doctoral research of Diego Quintero-Avellaneda (Universidad Nacional de Colombia, Manizales Campus). Version 1.3.2 is the version cited in the doctoral thesis; it keeps the data snapshot, code and results of Chapter 5 and Section 8.4 unchanged and updates the citation metadata.",
   "license": "MIT",
-  "version": "1.3.1",
-  "keywords": ["behavioral finance", "OWA operators", "RIM quantifier", "spectral risk measures", "suitability", "portfolio recommendation"]
+  "version": "1.3.2",
+  "keywords": [
+    "behavioral finance",
+    "OWA operators",
+    "RIM quantifier",
+    "spectral risk measures",
+    "suitability",
+    "portfolio recommendation"
+  ]
 }
