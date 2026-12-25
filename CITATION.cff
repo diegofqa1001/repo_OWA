@@ -1,28 +1,7 @@
-cff-version: 1.2.0
-message: "Si usa este software, cítelo con los metadatos de este archivo."
-title: "motor-recomendacion-owa: operador OWA espectral endógeno al perfil para recomendación de portafolios"
-authors:
-  - family-names: "Quintero-Avellaneda"
-    given-names: "Diego"
-    orcid: "https://orcid.org/0009-0008-2422-5374"
-    affiliation: "Faculty of Administration, Universidad Nacional de Colombia (National University of Colombia), Manizales Campus"
-version: 1.2.0
-message: "Si usa este software, cítelo con los metadatos de este archivo."
-title: "motor-recomendacion-owa: operador OWA espectral endógeno al perfil para recomendación de portafolios"
-authors:
-  - family-names: "Quintero-Avellaneda"
-    given-names: "Diego Fernando"
-    affiliation: "Universidad Nacional de Colombia, Sede Manizales"
-  - family-names: "Ramírez-Angulo"
-    given-names: "Pedro Julián"
-    affiliation: "Universidad Nacional de Colombia, Sede Manizales"
-  - family-names: "León-Castro"
-    given-names: "Ernesto"
-    affiliation: "Universidad Católica de la Santísima Concepción, Concepción, Chile"
-version: "1.3.1"
+cff-version: "1.3.1"
 date-released: "2026-10-26"
 license: MIT
-doi: 10.5281/zenodo.20695172  # DOI de concepto (resuelve a la versión más reciente)
+doi: 10.5281/zenodo.23670440  # versión 1.3.1; DOI de concepto: 10.5281/zenodo.20695172
 repository-code: "https://github.com/diegofqa1001/repo_OWA"
 keywords:
   - behavioral finance
